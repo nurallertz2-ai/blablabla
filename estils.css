@@ -1,0 +1,25 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    text-align: center;
+    background: greenyellow;
+    padding: 1em;
+}
+
+h1{
+    color: crimson;
+}
+
+p{
+    font-weight: bold;
+    padding: 1em;
+    margin: 1em auto;
+    width: 70%;
+}
+
+.textomolon{
+    color: aqua;
+    background: pink;
+}
